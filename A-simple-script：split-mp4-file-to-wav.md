@@ -26,7 +26,7 @@ for i, j, k in os.walk(musdb_path):
 complete_count = 0
 for mp4_path in mp4_file_path:
     mp4_dir_path = musdb_splittd_path + "/" + mp4_path.split("/")[-1]
-    mp4_dir_path = mp4_dir_path.split('.stem.')[0].replace("&","").replace("(","").replace(")","").replace("'","")
+    mp4_dir_path = mp4_dir_path.split('.stem.')[0].replace("&","").replace("(","").replace(")","").replace("'","").replace(","," ")
 
     os.mkdir(mp4_dir_path)
     print("start split : ", mp4_path)
